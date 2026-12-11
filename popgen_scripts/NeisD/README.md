@@ -6,7 +6,7 @@ This R script uses StAMPP to estimate Nei's genetic distances between population
 
 ## Requirements
 
-R with [StAMPP](https://cran.r-project.org/web/packages/StAMPP/index.html), [adegenet](https://cran.r-project.org/web/packages/adegenet/index.html), [vcfR](https://cran.r-project.org/web/packages/vcfR/index.html), [phangorn](https://cran.r-project.org/web/packages/phangorn/index.html), [viridisLite](https://cran.r-project.org/web/packages/viridisLite/index.html) and argparse (https://cran.r-project.org/web/packages/argparse/vignettes/argparse.html).
+R with [StAMPP](https://cran.r-project.org/web/packages/StAMPP/index.html), [adegenet](https://cran.r-project.org/web/packages/adegenet/index.html), [vcfR](https://cran.r-project.org/web/packages/vcfR/index.html), [phangorn](https://cran.r-project.org/web/packages/phangorn/index.html), [viridisLite](https://cran.r-project.org/web/packages/viridisLite/index.html) and [argparse](https://cran.r-project.org/web/packages/argparse/vignettes/argparse.html).
 
 
 ## Usage
