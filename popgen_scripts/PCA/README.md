@@ -6,7 +6,7 @@ This R script is based on scripts from [Magdalena Bohutínskás Github](https://
 
 ## Requirements
 
-R with [adegenet](https://cran.r-project.org/web/packages/adegenet/index.html), [argparse]() and [vcfR](https://cran.r-project.org/web/packages/vcfR/index.html)
+R with [adegenet](https://cran.r-project.org/web/packages/adegenet/index.html), [argparse](https://cran.r-project.org/web/packages/argparse/vignettes/argparse.html) and [vcfR](https://cran.r-project.org/web/packages/vcfR/index.html)
 
 
 ## Usage
