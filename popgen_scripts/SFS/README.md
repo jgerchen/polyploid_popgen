@@ -46,7 +46,7 @@ individual6&lt;TAB&gt;population2&lt;TAB&gt;4
 
 ### Output files:
 
--- SFS_1D.pdf 1D SFS as barplots, one per population as defined in the pop_map 
+- SFS_1D.pdf 1D SFS as barplots, one per population as defined in the pop_map 
 
--- SFS_2D.pdf 2D SFS as heatmaps, one per population as defined in the pop_map. There can be some issues with the color gradient when the number of sites is small.
+- SFS_2D.pdf 2D SFS as heatmaps, one per population as defined in the pop_map. There can be some issues with the color gradient when the number of sites is small.
 
